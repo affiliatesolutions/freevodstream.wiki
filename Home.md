@@ -11,8 +11,8 @@ http://api.freevodstream.com/api-doc/#/
           "thumbnail": "http:\/\/api.freevodstream.com\/images\/logo_vs_small.png"
           }
         }
-     }
-   }
+      }
+    }
 
 
 
